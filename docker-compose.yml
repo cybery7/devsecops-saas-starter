@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: devsecops-saas-api
+    ports:
+      - "4000:4000"
+    env_file:
+      - .env.example
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped

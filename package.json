@@ -1,0 +1,23 @@
+{
+  "name": "devsecops-saas-starter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Production-ready DevSecOps SaaS Starter Kit: RBAC Auth, scrypt hashing, JWT, structured audit logs, rate limiting, hardened Docker & security CI",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/app.test.ts"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.2",
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  }
+}
