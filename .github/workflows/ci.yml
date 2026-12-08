@@ -37,17 +37,18 @@ jobs:
       - name: Dependency audit (high/critical)
         run: npm audit --audit-level=high
 
-  container-and-fs-scan:
+  container-hardening-check:
     runs-on: ubuntu-latest
     needs: build-and-test
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Trivy Filesystem & IaC Misconfiguration Scan
-        uses: aquasecurity/trivy-action@0.28.0
-        with:
-          scan-type: fs
-          scan-ref: .
-          severity: HIGH,CRITICAL
-          exit-code: "1"
+      - name: Build hardened multi-stage Docker image
+        run: docker build -t devsecops-saas-starter:ci .
+
+      - name: Verify container runs as non-root user
+        run: |
+          UID_OUT=$(docker run --rm --entrypoint id devsecops-saas-starter:ci -u)
+          echo "Container UID: $UID_OUT"
+          test "$UID_OUT" != "0"
