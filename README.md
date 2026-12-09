@@ -1,6 +1,6 @@
 # DevSecOps SaaS Starter Kit
 
-[![DevSecOps CI Pipeline](https://github.com/Aliakbar4k/devsecops-saas-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/Aliakbar4k/devsecops-saas-starter/actions/workflows/ci.yml)
+[![DevSecOps CI Pipeline](https://github.com/cybery7/devsecops-saas-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/cybery7/devsecops-saas-starter/actions/workflows/ci.yml)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](./LICENSE)
 
@@ -34,7 +34,7 @@
 ## Quick Start
 
 ```bash
-git clone https://github.com/Aliakbar4k/devsecops-saas-starter.git
+git clone https://github.com/cybery7/devsecops-saas-starter.git
 cd devsecops-saas-starter
 cp .env.example .env
 npm install

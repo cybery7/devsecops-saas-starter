@@ -10,4 +10,4 @@
 
 ## Reporting a Vulnerability
 
-Please report vulnerabilities privately via [GitHub Security Advisories](https://github.com/Aliakbar4k/devsecops-saas-starter/security/advisories/new).
+Please report vulnerabilities privately via [GitHub Security Advisories](https://github.com/cybery7/devsecops-saas-starter/security/advisories/new).
